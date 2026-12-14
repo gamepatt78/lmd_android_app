@@ -12,7 +12,7 @@ class AppState extends ChangeNotifier {
   static const _key = 'lmd.state.v1';
   static const _secureKey = 'lmd.auth.token';
   static const _secureStorage = FlutterSecureStorage(
-    aOptions: AndroidOptions(encryptedSharedPreferences: true),
+    aOptions: AndroidOptions(migrateWithBackup: true, resetOnError: false),
   );
 
   Map<String, dynamic>? point; // {lat, lng}

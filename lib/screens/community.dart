@@ -76,8 +76,8 @@ bool needSignIn(BuildContext context, String next) {
   return true;
 }
 
-void shareTrip(Map t) => Share.share(
-    'Join my trip "${t['title']}" to ${t['dest']} (${tripDates(t)}) on ${Config.brand}: ${t['shareUrl'] ?? '${Config.siteUrl}/community/${t['id']}'}');
+void shareTrip(Map t) => SharePlus.instance.share(ShareParams(text:
+    'Join my trip "${t['title']}" to ${t['dest']} (${tripDates(t)}) on ${Config.brand}: ${t['shareUrl'] ?? '${Config.siteUrl}/community/${t['id']}'}'));
 
 /// Join travel – same as the website (Community.jsx): kind chips · Open trips / My trips · Start a trip · row cards · Your moments.
 const joinKinds = [

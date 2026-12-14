@@ -587,8 +587,8 @@ class _BookingScreenState extends State<BookingScreen> {
                               mode: LaunchMode.externalApplication)),
                     V2Chip('Share',
                         icon: Icons.ios_share_rounded,
-                        onTap: () => Share.share(
-                            'My stay at ${h['name']} · Booking ${x['bookingId']} · ${Config.brand}')),
+                        onTap: () => SharePlus.instance.share(ShareParams(text:
+                            'My stay at ${h['name']} · Booking ${x['bookingId']} · ${Config.brand}'))),
                     V2Chip('Help with this booking',
                         icon: Icons.support_agent_rounded,
                         onTap: () => context.push('/contact')),

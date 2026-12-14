@@ -387,8 +387,8 @@ class _HotelScreenState extends State<HotelScreen> {
                 top: MediaQuery.paddingOf(context).top + 12,
                 child: _roundBtn(
                     Icons.ios_share_rounded,
-                    () => Share.share(
-                        '${hh['name']} on ${Config.brand}: ${Config.siteUrl}/hotel/${widget.id}'))),
+                    () => SharePlus.instance.share(ShareParams(text:
+                        '${hh['name']} on ${Config.brand}: ${Config.siteUrl}/hotel/${widget.id}')))),
             Positioned(
                 right: 12,
                 top: MediaQuery.paddingOf(context).top + 12,

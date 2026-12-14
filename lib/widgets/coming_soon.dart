@@ -345,8 +345,8 @@ class _ComingSoonState extends State<ComingSoon> {
                 children: [
                   FilledButton(
                       style: FilledButton.styleFrom(backgroundColor: V2.red),
-                      onPressed: () => Share.share(
-                          'I just asked Last Minutes Deal to come to $c. Add your vote too, more requests bring it live sooner: $site'),
+                      onPressed: () => SharePlus.instance.share(ShareParams(text:
+                          'I just asked Last Minutes Deal to come to $c. Add your vote too, more requests bring it live sooner: $site')),
                       child: const Text('Share with friends')),
                   OutlinedButton(
                       onPressed: () => context.push('/hotels/mumbai'),

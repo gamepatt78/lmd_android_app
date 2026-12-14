@@ -1,11 +1,11 @@
 name: lmd_app
 description: Last Minutes Deal – true last minute stay deals. Flutter app for Android (Play Store), iOS, tablets and web.
 publish_to: none
-version: 2.0.0+98
+version: 2.0.0+2104
 
 environment:
-  sdk: ">=3.4.0 <4.0.0"
-  flutter: ">=3.22.0"
+  sdk: ">=3.12.0 <4.0.0"
+  flutter: ">=3.44.0"
 
 dependencies:
   flutter:
@@ -14,7 +14,7 @@ dependencies:
   go_router: ^14.6.2          # same routes as the website
   http: ^1.2.2                # calls your back end (/api/*)
   shared_preferences: ^2.3.3  # dates, guests, currency, login, wishlist on the device
-  flutter_secure_storage: ^9.2.4
+  flutter_secure_storage: ^10.3.1
   geolocator: ^13.0.2         # GPS for "near me"
   google_fonts: ^6.2.1        # Inter, Poppins, Playfair Display
   intl: ^0.19.0               # money and dates
@@ -25,7 +25,7 @@ dependencies:
   url_launcher: ^6.3.1        # call, email, directions
   webview_flutter: ^4.10.0    # Nuitée payment form (web SDK) inside the app
   flutter_cashfree_pg_sdk: ^2.5.0+53   # Cashfree checkout (partner stays, RateHawk, Hotelbeds)
-  share_plus: ^10.1.2
+  share_plus: ^13.3.1
   flutter_svg: ^2.0.10+1       # LMD design drawings (assets/images/lmd/ill)
 
 dev_dependencies:

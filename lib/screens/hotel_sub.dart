@@ -1230,8 +1230,8 @@ class MapScreen extends StatelessWidget {
                                         btn(
                                             Icons.ios_share_rounded,
                                             'Share',
-                                            () => Share.share(
-                                                '${h['name']} · $address · https://www.google.com/maps/search/?api=1&query=${h['lat']},${h['lng']}')),
+                                            () => SharePlus.instance.share(ShareParams(text:
+                                                '${h['name']} · $address · https://www.google.com/maps/search/?api=1&query=${h['lat']},${h['lng']}'))),
                                       ]),
                                     ])),
                             if ((h['nearby'] as List?)?.isNotEmpty == true)
